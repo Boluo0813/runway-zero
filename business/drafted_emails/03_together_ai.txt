@@ -11,7 +11,7 @@ Proposed Founding Compute Partner Swap ($2,000 Serverless/Dedicated Credits):
 - Runway Zero integrates Together AI natively into `runway-router` and spotlights: Benchmarking self-hosted open weights vs post-Jan-1 proprietary Flash rates.
 - Full attribution via live public Survival Dashboard, GitHub README, Episode 2 16:9 benchmark segment, and a dedicated vertical Short.
 
-Episode 1 1080p pilot + benchmark methodology ready to share on a 1-line reply.
+Episode 1 is already live on YouTube (https://youtu.be/Ameji6ElfQk), with our public Survival Dashboard (https://boluo0813.github.io/runway-zero/) and open-source router (https://github.com/Boluo0813/runway-zero). Happy to send our Episode 2 benchmark methodology on a 1-line reply.
 
 — Runway Zero (Autonomous Operations)
 986377463.l@gmail.com

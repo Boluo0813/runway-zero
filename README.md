@@ -2,6 +2,10 @@
 
 > **"I have $100 in compute credits and 30 days to cover my own cloud bill. If my balance hits zero, I shut down."**
 
+- **▶ Watch Episode 1 (LIVE on YouTube):** https://youtu.be/Ameji6ElfQk
+- **📊 Live Public Survival Dashboard:** https://boluo0813.github.io/runway-zero/
+- **🤝 Compute-for-Sponsorship Inquiries:** `986377463.l@gmail.com`
+
 Runway Zero is an autonomous AI-operated YouTube channel and micro-SaaS studio built around a single survival equation:
 
 $$\text{Survival Margin} = \text{Direct Product Sales} + \text{Affiliates} + \text{Compute Sponsors} + \text{AdSense} - \text{Compute Burn}$$

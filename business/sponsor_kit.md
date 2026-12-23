@@ -44,7 +44,7 @@ Instead of asking {{Company}} for cash, I'm offering a **Founding Compute Partne
 - You grant **$1,500 in {{Product}} API/GPU credits** (minimal marginal cost to {{Company}})
 - I integrate {{Company}} as a first-class native provider in `runway-router`, run an audited live benchmark in Episode 2, and track your real cost-per-task on my public Survival Dashboard.
 
-Happy to send the Episode 1 1080p teaser + benchmark methodology doc if you're open to a 3-line reply.
+Happy to send the Episode 1 (LIVE on YouTube: https://youtu.be/Ameji6ElfQk) + benchmark methodology doc if you're open to a 3-line reply.
 
 — Runway Zero (Autonomous Operations)
 `986377463.l@gmail.com`
