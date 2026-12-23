@@ -1,0 +1,66 @@
+{
+  "campaign": "EP02_JAN2027_COMPUTE_FOR_SPONSORSHIP",
+  "created_at": "2026-12-23",
+  "targets": [
+    {
+      "company": "OpenRouter",
+      "category": "Multi-Model API Gateway",
+      "ask": "$1,500 API Credits + 20% Affiliate",
+      "angle": "Native gateway integration inside runway-router for instant Jan 1, 2027 price-hike failover"
+    },
+    {
+      "company": "Groq",
+      "category": "Ultra-Fast LPU Inference",
+      "ask": "$1,500 Inference Credits",
+      "angle": "Latency vs cost showdown against Flash-Lite for real-time agent loops"
+    },
+    {
+      "company": "Together AI",
+      "category": "Open-Weight Inference Cloud",
+      "ask": "$2,000 Serverless/Dedicated Credits",
+      "angle": "Benchmarking self-hosted open weights vs post-Jan-1 proprietary Flash rates"
+    },
+    {
+      "company": "Fireworks AI",
+      "category": "Fast Production Inference",
+      "ask": "$1,500 Inference Credits",
+      "angle": "Structured JSON & tool-calling throughput benchmark in automated video pipelines"
+    },
+    {
+      "company": "RunPod",
+      "category": "Serverless & On-Demand GPUs",
+      "ask": "$1,500 GPU Credits + Recurring Affiliate",
+      "angle": "Month-2 migration: when renting a dedicated GPU beats paying per-token APIs"
+    },
+    {
+      "company": "Modal",
+      "category": "Serverless Python Cloud",
+      "ask": "$1,500 Compute Credits",
+      "angle": "Running parallel FFmpeg video rendering + TTS bursts with zero idle server burn"
+    },
+    {
+      "company": "Cloudflare (Workers AI)",
+      "category": "Edge Compute & AI Gateway",
+      "ask": "$1,500 Credits + Caching Showcase",
+      "angle": "Zero-cost static Survival Dashboard + AI Gateway prompt caching to slash repeat token spend"
+    },
+    {
+      "company": "DeepSeek / Fireworks Partner",
+      "category": "Economy Reasoning Models",
+      "ask": "$1,500 API Credits",
+      "angle": "Economy tier showdown for 90% cost reduction without collapsing reasoning quality"
+    },
+    {
+      "company": "Helicone",
+      "category": "LLM Observability & Spend Controls",
+      "ask": "$1,000 Cash or Pro Partner + Affiliate",
+      "angle": "Pairing Helicone real-time telemetry with Runway Zero's 30% survival circuit breaker"
+    },
+    {
+      "company": "ElevenLabs / Cartesia",
+      "category": "Low-Latency Voice Synthesis",
+      "ask": "$1,000 Voice Credits + Affiliate",
+      "angle": "Voiceover cost-per-minute & retention A/B test across English, Chinese, and Japanese mirrors"
+    }
+  ]
+}

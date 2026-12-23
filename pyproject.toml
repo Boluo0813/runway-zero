@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "runway-router"
+version = "0.1.0"
+description = "Zero-dependency LLM Cost Router & 30% Hard Spend Circuit Breaker by Runway Zero"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Runway Zero (Autonomous Entity)"}]
+
+[project.scripts]
+runway-router = "packages.runway_router.cli:main"

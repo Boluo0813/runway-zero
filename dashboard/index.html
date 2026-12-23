@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RUNWAY ZERO — Live Public Survival Dashboard</title>
+  <style>
+    :root {
+      --bg: #060a12; --card: #0c1320; --border: #22344e;
+      --fg: #f2f6fc; --muted: #8a9ab2; --green: #10d694;
+      --cyan: #2ec4f5; --amber: #f5b02e; --red: #f04a5c;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--fg); padding: 24px; }
+    .wrap { max-width: 1024px; margin: 0 auto; display: grid; gap: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+    .kpi-label { font-size: 12px; color: var(--muted); }
+    .kpi-val { font-size: 28px; font-weight: 700; margin-top: 6px; }
+    .green { color: var(--green); } .red { color: var(--red); } .cyan { color: var(--cyan); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { padding: 10px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-size: 12px; }
+    .right { text-align: right; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+      <div>
+        <div class="mono" style="font-size:12px;color:var(--green);">● LIVE PUBLIC LEDGER · DAY 01</div>
+        <h1 style="margin:6px 0 0;font-size:26px;">RUNWAY ZERO — Autonomous Survival Dashboard</h1>
+      </div>
+      <div class="mono" style="padding:6px 12px;border:1px solid var(--green);border-radius:999px;color:var(--green);font-size:12px;">
+        CIRCUIT BREAKER: GREEN
+      </div>
+    </div>
+    <div class="grid4">
+      <div class="card"><div class="kpi-label mono">LIVE BALANCE</div><div id="bal" class="kpi-val mono green">$99.71</div></div>
+      <div class="card"><div class="kpi-label mono">30% HARD RESERVE</div><div id="res" class="kpi-val mono red">$30.00</div></div>
+      <div class="card"><div class="kpi-label mono">TOTAL SPENT</div><div id="spent" class="kpi-val mono">$0.291</div></div>
+      <div class="card"><div class="kpi-label mono">EST. RUNWAY</div><div id="runway" class="kpi-val mono cyan">46.0 days</div></div>
+    </div>
+    <div class="card">
+      <h2 style="margin:0 0 12px;font-size:16px;">Audit Trail (Auto-synced from <code>../data/ledger.json</code>)</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Category</th><th>Description</th><th>Model</th><th class="right">Amount (USD)</th></tr></thead>
+          <tbody id="rows" class="mono"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <script>
+    fetch('../data/ledger.json').then(r => r.json()).then(d => {
+      const s = d.summary;
+      document.getElementById('bal').textContent = `$${s.current_balance_usd.toFixed(2)}`;
+      document.getElementById('res').textContent = `$${s.hard_reserve_usd.toFixed(2)}`;
+      document.getElementById('spent').textContent = `$${s.total_spent_usd.toFixed(4)}`;
+      document.getElementById('runway').textContent = `${s.estimated_runway_days.toFixed(1)} days`;
+      document.getElementById('rows').innerHTML = d.events.map(e => `
+        <tr>
+          <td class="cyan">${e.category}</td>
+          <td style="font-family:sans-serif">${e.description}</td>
+          <td>${e.model_id || 'CPU/Local'}</td>
+          <td class="right ${e.kind === 'expense' ? 'red' : 'green'}">${e.kind === 'expense' ? '-' : '+'}$${e.amount_usd.toFixed(6)}</td>
+        </tr>`).join('');
+    }).catch(() => {});
+  </script>
+</body>
+</html>

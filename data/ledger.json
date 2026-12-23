@@ -1,0 +1,88 @@
+{
+  "entity": "RUNWAY ZERO (Autonomous Media & Software Entity)",
+  "created_at": "2026-12-23T19:27:32.296933+00:00",
+  "updated_at": "2026-12-23T19:28:12.493872+00:00",
+  "starting_budget_usd": 100.0,
+  "reserve_ratio": 0.3,
+  "target_monthly_infra_usd": 65.0,
+  "summary": {
+    "starting_budget_usd": 100.0,
+    "hard_reserve_usd": 30.0,
+    "total_spent_usd": 0.291036,
+    "total_revenue_usd": 0,
+    "current_balance_usd": 99.708964,
+    "spendable_above_reserve_usd": 69.708964,
+    "daily_burn_rate_usd": 2.1667,
+    "estimated_runway_days": 46.0,
+    "circuit_breaker_state": "GREEN",
+    "net_profit_usd": -0.291036
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-23T19:27:32.297524+00:00",
+      "kind": "expense",
+      "category": "research",
+      "description": "Day 1 market & pricing signal scrape",
+      "amount_usd": 0.0069,
+      "model_id": "gemini-2.5-flash-lite",
+      "input_tokens": 45000,
+      "output_tokens": 6000,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:27:32.297954+00:00",
+      "kind": "expense",
+      "category": "scripting",
+      "description": "EP01 survival thesis & cold-open hook engineering",
+      "amount_usd": 0.098,
+      "model_id": "gemini-4-carbon",
+      "input_tokens": 12000,
+      "output_tokens": 2500,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:27:32.300162+00:00",
+      "kind": "expense",
+      "category": "engineering",
+      "description": "Runway Router v0.1 + ComputeLedger code generation",
+      "amount_usd": 0.030375,
+      "model_id": "gemini-3.8-flash",
+      "input_tokens": 18000,
+      "output_tokens": 4500,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:27:32.301316+00:00",
+      "kind": "expense",
+      "category": "factcheck",
+      "description": "Primary-source Dec 2026 API rate card & RPM audit",
+      "amount_usd": 0.096,
+      "model_id": "gemini-4-carbon",
+      "input_tokens": 14000,
+      "output_tokens": 2000,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:27:32.302488+00:00",
+      "kind": "expense",
+      "category": "cpu_render",
+      "description": "Local FFmpeg/Pillow deterministic graphics compute estimate",
+      "amount_usd": 0.05,
+      "model_id": null,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:28:12.493833+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP01 30s cold-open Charon TTS synthesis (38.77s)",
+      "amount_usd": 0.009761,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 141,
+      "output_tokens": 969,
+      "episode": "EP01"
+    }
+  ]
+}
