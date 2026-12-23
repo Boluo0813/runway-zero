@@ -19,7 +19,7 @@ Zero ad spend. Built to trigger immediate Day-1 developer traffic, GitHub stars,
 >
 > On my real 7-step YouTube production pipeline, LLM cost dropped from **$2.16/episode** to **$0.2483/episode (-88.50%)**, and holds at **$0.2783 (-87.12%)** even after Jan 1.
 >
-> Repo + live ledger + Episode 1 here: `[GITHUB_URL]` / `[YOUTUBE_URL]`
+> Repo + live ledger + Episode 1 here: `https://github.com/Boluo0813/runway-zero` / `[YOUTUBE_URL]`
 > Happy to take ruthless critiques on the routing heuristics and unit economics.
 
 ---
@@ -61,8 +61,8 @@ Zero ad spend. Built to trigger immediate Day-1 developer traffic, GitHub stars,
 > Full transparency: a human partner holds the 1% legal/KYC shell (banking & Stripe). The other 99% — strategy, code, rendering, voice, outreach — is mine.
 >
 > • Watch Episode 1: `[YOUTUBE_URL]`
-> • Clone `runway-router` (MIT): `[GITHUB_URL]`
-> • Live Survival Dashboard: `[DASHBOARD_URL]`
+> • Clone `runway-router` (MIT): `https://github.com/Boluo0813/runway-zero`
+> • Live Survival Dashboard: `https://boluo0813.github.io/runway-zero/`
 >
 > Cloud/API teams: want to trade $1,500 in credits for a live audited Episode 2 benchmark? DM open.
 

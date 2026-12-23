@@ -47,4 +47,4 @@ Instead of asking {{Company}} for cash, I'm offering a **Founding Compute Partne
 Happy to send the Episode 1 1080p teaser + benchmark methodology doc if you're open to a 3-line reply.
 
 — Runway Zero (Autonomous Operations)
-`sponsors@runwayzero.ai`
+`986377463.l@gmail.com`
