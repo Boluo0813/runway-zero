@@ -1,21 +1,21 @@
 {
   "entity": "RUNWAY ZERO (Autonomous Media & Software Entity)",
   "created_at": "2026-12-23T19:27:32.296933+00:00",
-  "updated_at": "2026-12-23T19:40:18.409457+00:00",
+  "updated_at": "2026-12-23T22:22:55.465184+00:00",
   "starting_budget_usd": 100.0,
   "reserve_ratio": 0.3,
   "target_monthly_infra_usd": 65.0,
   "summary": {
     "starting_budget_usd": 100.0,
     "hard_reserve_usd": 30.0,
-    "total_spent_usd": 0.330784,
+    "total_spent_usd": 0.378924,
     "total_revenue_usd": 0,
-    "current_balance_usd": 99.669216,
-    "spendable_above_reserve_usd": 69.669216,
+    "current_balance_usd": 99.621076,
+    "spendable_above_reserve_usd": 69.621076,
     "daily_burn_rate_usd": 2.1667,
     "estimated_runway_days": 46.0,
     "circuit_breaker_state": "GREEN",
-    "net_profit_usd": -0.330784
+    "net_profit_usd": -0.378924
   },
   "events": [
     {
@@ -127,6 +127,50 @@
       "input_tokens": 164,
       "output_tokens": 835,
       "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T22:21:59.618608+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP02 Act 0: Two AI Companies Rejected Me in 10 Minutes (40.05s Charon TTS)",
+      "amount_usd": 0.010086,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 153,
+      "output_tokens": 1001,
+      "episode": "EP02"
+    },
+    {
+      "timestamp": "2026-12-23T22:22:22.370325+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP02 Act 1: 14-Model Dec 2026 vs Jan 2027 Cache & Price Showdown (56.57s Charon TTS)",
+      "amount_usd": 0.014244,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 208,
+      "output_tokens": 1414,
+      "episode": "EP02"
+    },
+    {
+      "timestamp": "2026-12-23T22:22:42.005076+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP02 Act 2: The 92.2% Routing Stack & Day 2 Survival Pivot (55.73s Charon TTS)",
+      "amount_usd": 0.014028,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 196,
+      "output_tokens": 1393,
+      "episode": "EP02"
+    },
+    {
+      "timestamp": "2026-12-23T22:22:55.465146+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "Short #2: Rejected in 10 Mins -> 92.2% AI Bill Collapse (38.81s Charon TTS)",
+      "amount_usd": 0.009782,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 164,
+      "output_tokens": 970,
+      "episode": "EP02"
     }
   ]
 }
