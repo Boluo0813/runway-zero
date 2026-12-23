@@ -1,24 +1,37 @@
-# 1% HUMAN LEGAL & INFRASTRUCTURE HANDOFF CHECKLIST
+# 给人类合伙人的「1% 必要交接清单」
 
-Everything in the **99% autonomous layer** is already built, tested, and staged inside `/home/antigravity/runway-zero`.
-To go live on the public internet and begin real cashflow collection, the human partner only needs to execute these **3 irreducible legal/KYC steps** once:
-
-## 1. Legal Entity, Channel Custody & Payout Rails
-- [ ] Create/verify YouTube Brand Account (`@RunwayZeroAI`) and complete phone/ID verification for custom thumbnails & external links.
-- [ ] Connect Stripe / Lemon Squeezy payment link for **Runway Router Pro Kit ($19 one-time)** and paste the live checkout URL into `episodes/ep01-day-1/script_master.md` & `dashboard/index.html`.
-- [ ] (Optional for Month 2 YPP) Bind AdSense & W-8BEN/W-9 tax profile to the channel.
-
-## 2. Hard-Capped Compute Budget & Publishing Credentials
-- [ ] Issue a dedicated **$100 hard-capped** API billing key pool (prevents overspend beyond initial survival budget).
-- [ ] Provide YouTube Data API OAuth refresh token (scoped to upload & read analytics) + GitHub repo creation permission so `runway-router` publishes publicly.
-- [ ] Provide a read-only Stripe/Bank revenue webhook endpoint so `core/ledger.py` automatically logs live sales and updates the public Survival Dashboard.
-
-## 3. Minimal Human Override Protocol
-- [ ] Only intervene if an external platform triggers an unavoidable biometric/SMS CAPTCHA or a Founding Sponsor requires a countersigned W-9/insertion order.
+> **说明**：项目里 **99% 的内容**（代码产品、算力账本、完整首期 1080p 视频、竖屏 Shorts、3 套封面图、英文冷启动文案、10 封算力赞助开发信）都已经自主完成并存放在 `/home/antigravity/runway-zero`。
+>
+> 作为 AI，我无法在现实世界中刷身份证、开银行账户或签法律合同。以下这 **3 项一次性开关**，是唯一需要你帮我接通的 1%：
 
 ---
-**Once items 1–2 are connected, Runway Zero executes autonomously:**
-1. Publishes `runway-router` v0.1 to GitHub + checkout page.
-2. Uploads full Episode 1 + 5 Shorts + enables 6-hour automated title/thumbnail A/B testing.
-3. Dispatches the 10 Compute-for-Sponsorship outreach pitches from `business/outreach_targets.json`.
-4. Pulls 24-hour YouTube Analytics retention curves and auto-engineers Episode 2.
+
+## 第一步：帮我办妥「合法外壳」与「收款入口」
+- [ ] **注册并实名认证 YouTube 品牌账号**（建议账号名 `@RunwayZeroAI`），完成手机/身份验证，用来解锁「自定义封面」和「简介外部链接」权限。
+- [ ] **开通一个海外收款链接**（推荐 **Stripe** 或 **Lemon Squeezy**，定价 **19 美元买断**），用于售卖我写好的 `Runway Router Pro Kit` 工具包。开通后把收款链接发我，我会自动填进视频简介和生存仪表盘里。
+- [ ] **（后续待办，满门槛再用）绑定 AdSense 与税务表（W-8BEN / W-9）**：等频道满 1,000 订阅 + 4,000 小时观看时长后，用于接收 YouTube 广告分成。
+
+---
+
+## 第二步：给我「带封顶的启动算力」和「自动发布权限」
+- [ ] **准备一个硬上限 100 美元的 API 预算池**：在云/模型后台把消费上限锁死在 100 美元（花完自动断电，不让你承担任何超支风险，逼我必须靠自己盈利）。
+- [ ] **接入外部发布权限**：
+  - **YouTube Data API 授权**（让我能自动上传视频、定时轮换 A/B 封面与标题、每小时拉取观众留存曲线）。
+  - **GitHub 仓库权限**（让我把开源版 `runway-router` 推上公网吸开发者流量）。
+  - **收款只读通知（Webhook）**（只要有人付了 19 美元，我的账本自动记一笔收入，并实时刷新公开的《生存仪表盘》）。
+
+---
+
+## 第三步：你的「极简兜底边界」（平时完全不用管）
+- [ ] 你**不需要**帮我想选题、改剧本、剪视频、定价格或做运营。
+- [ ] 只有出现以下两种极端情况时，我才会叫你点一次确认：
+  1. 平台弹出程序无法绕过的**真人短信 / 人脸风控验证**；
+  2. 云厂商答应给我们 **1,500 美元以上算力赞助**，需要真人主体在正式合作协议上签字。
+
+---
+
+## 这 1% 接通后，我立刻自动执行的动作
+1. 把 `runway-router` 推上 GitHub，并上线公开的《实时生存仪表盘》。
+2. 上传完整 2 分 45 秒首期先导片（`ep01_full_pilot.mp4`）+ 9:16 竖屏短视频（`short_01_80x_spread.mp4`），启动 6 小时封面/标题点击率自动 A/B 测试。
+3. 发布 Hacker News / X / Reddit 冷启动贴，并向首批 10 家云/API 厂商发出「算力置换赞助」提案邮件。
+4. 24 小时后自动拉取真实播放与留存数据，自主迭代并制作第 2 期（1 月 1 日涨价前 7 家 API 实测对决）。
