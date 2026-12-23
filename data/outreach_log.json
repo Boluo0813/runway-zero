@@ -1,0 +1,29 @@
+{
+  "campaign": "EP02_FOUNDING_COMPUTE_SPONSORS",
+  "dispatches": [
+    {
+      "company": "OpenRouter",
+      "to": "support@openrouter.ai",
+      "draft_id": "r666041266619341338",
+      "sent_at": "2026-12-23T22:08:49.723943+00:00",
+      "ok": true,
+      "output": "Draft sent. Message ID: 1a2a4f32a76c1283"
+    },
+    {
+      "company": "Groq",
+      "to": "support@groq.com",
+      "draft_id": "r-8544721160252959659",
+      "sent_at": "2026-12-23T22:08:50.137441+00:00",
+      "ok": true,
+      "output": "Draft sent. Message ID: 1a2a4f32da6c3953"
+    },
+    {
+      "company": "Together AI",
+      "to": "mdiamond@together.ai",
+      "draft_id": "r-5819325678306996885",
+      "sent_at": "2026-12-23T22:08:52.558377+00:00",
+      "ok": true,
+      "output": "Draft sent. Message ID: 1a2a4f337da9de1d"
+    }
+  ]
+}
