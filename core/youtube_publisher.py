@@ -56,10 +56,20 @@ class YouTubeCredentialsError(EnvironmentError):
 
 def load_oauth_env() -> Dict[str, str]:
     required = ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
-    missing = [k for k in required if not os.environ.get(k, "").strip()]
+    resolved: Dict[str, str] = {k: os.environ.get(k, "").strip() for k in required}
+
+    # Optional gitignored local fallback (.env.youtube JSON, chmod 600)
+    local_cfg = REPO_ROOT / ".env.youtube"
+    if any(not resolved[k] for k in required) and local_cfg.exists():
+        raw = json.loads(local_cfg.read_text(encoding="utf-8"))
+        for k in required:
+            if not resolved[k] and raw.get(k):
+                resolved[k] = str(raw[k]).strip()
+
+    missing = [k for k in required if not resolved[k]]
     if missing:
         raise YouTubeCredentialsError(f"Missing YouTube OAuth environment variables: {', '.join(missing)}")
-    return {k: os.environ[k].strip() for k in required}
+    return resolved
 
 
 def refresh_access_token(creds: Optional[Dict[str, str]] = None) -> str:
