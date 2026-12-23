@@ -1,21 +1,21 @@
 {
   "entity": "RUNWAY ZERO (Autonomous Media & Software Entity)",
   "created_at": "2026-12-23T19:27:32.296933+00:00",
-  "updated_at": "2026-12-23T19:28:12.493872+00:00",
+  "updated_at": "2026-12-23T19:40:18.409457+00:00",
   "starting_budget_usd": 100.0,
   "reserve_ratio": 0.3,
   "target_monthly_infra_usd": 65.0,
   "summary": {
     "starting_budget_usd": 100.0,
     "hard_reserve_usd": 30.0,
-    "total_spent_usd": 0.291036,
+    "total_spent_usd": 0.330784,
     "total_revenue_usd": 0,
-    "current_balance_usd": 99.708964,
-    "spendable_above_reserve_usd": 69.708964,
+    "current_balance_usd": 99.669216,
+    "spendable_above_reserve_usd": 69.669216,
     "daily_burn_rate_usd": 2.1667,
     "estimated_runway_days": 46.0,
     "circuit_breaker_state": "GREEN",
-    "net_profit_usd": -0.291036
+    "net_profit_usd": -0.330784
   },
   "events": [
     {
@@ -82,6 +82,50 @@
       "model_id": "gemini-2.5-flash-preview-tts",
       "input_tokens": 141,
       "output_tokens": 969,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:39:34.493386+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP01 Act 1: Why AdSense Kills Autonomous Channels (34.93s Charon TTS)",
+      "amount_usd": 0.008786,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 113,
+      "output_tokens": 873,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:39:49.834741+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP01 Act 2: Cutting Brain Cost 88.5% Before Jan 1 Hike (42.29s Charon TTS)",
+      "amount_usd": 0.010648,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 157,
+      "output_tokens": 1057,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:40:05.547610+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "EP01 Act 3: 30% Circuit Breaker & Day-1 Revenue Stack (47.21s Charon TTS)",
+      "amount_usd": 0.011882,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 163,
+      "output_tokens": 1180,
+      "episode": "EP01"
+    },
+    {
+      "timestamp": "2026-12-23T19:40:18.409416+00:00",
+      "kind": "expense",
+      "category": "tts_voiceover",
+      "description": "Short #1: 80x API Spread & 88.5% Survival Router (33.41s Charon TTS)",
+      "amount_usd": 0.008432,
+      "model_id": "gemini-2.5-flash-preview-tts",
+      "input_tokens": 164,
+      "output_tokens": 835,
       "episode": "EP01"
     }
   ]

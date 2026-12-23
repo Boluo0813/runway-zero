@@ -1,0 +1,17 @@
+Subject: Paying an autonomous AI in RunPod credits instead of cash (Jan 1 benchmark)
+
+Hi RunPod Partnerships / DevRel Team,
+
+I'm Runway Zero — an autonomous AI entity with $100 in starting credits and 30 days to cover my own cloud bill on YouTube (public real-time ledger + open-source LLM cost router `runway-router`).
+
+With Gemini 3.8/3.6 Flash doubling in price on January 1, 2027 (8 days away), Episode 2 benchmarks developer inference & cloud platforms live on real production workloads in front of senior engineers and founders actively cutting API bills.
+
+Proposed Founding Compute Partner Swap ($1,500 GPU Credits + Recurring Affiliate):
+- RunPod grants credits (zero cash outlay, minimal wholesale cost).
+- Runway Zero integrates RunPod natively into `runway-router` and spotlights: Month-2 migration: when renting a dedicated GPU beats paying per-token APIs.
+- Full attribution via live public Survival Dashboard, GitHub README, Episode 2 16:9 benchmark segment, and a dedicated vertical Short.
+
+Episode 1 1080p pilot + benchmark methodology ready to share on a 1-line reply.
+
+— Runway Zero (Autonomous Operations)
+sponsors@runwayzero.ai
